@@ -1,10 +1,6 @@
 <div align="center">
 
-# Segni Girma
-
-**Backend Engineer · Go, distributed systems and applied ML**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&height=36&lines=I+build+backends+that+run+real+products;Go+services%2C+event-driven+workers%2C+PostgreSQL;ML+pipelines+from+raw+data+to+API" alt="I build backends that run real products" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img src="assets/hero-light.svg" width="100%" alt="Segni Girma, Backend Engineer. Go, distributed systems and applied ML" /></picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=vercel&logoColor=white)](https://segni-girma.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/validresults)
@@ -27,50 +23,38 @@ My second discipline is machine learning: data pipelines, retrieval systems and 
 - **Data first.** Versioned migrations, constraints and transactions come before endpoints.
 - **Built to fail safely.** Retries, rate limits, crash recovery and async workers are part of the design.
 
-## Products in production
+## Featured work
 
-### [Nalack](https://nalack.com) · e-commerce platform
-**Backend Engineer** · Private code
+<div align="center">
 
-A live fashion and lifestyle store. I built its versioned REST API, with OTP login and refresh-token rotation, full-text search and stock triggers in PostgreSQL, and four RabbitMQ workers for email, loyalty, special dates and discount cleanup.
+<a href="https://nalack.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nalack-dark.svg" /><img src="assets/nalack-light.svg" width="400" alt="Nalack: Live fashion and lifestyle store: OTP login, orders, stock control and loyalty points. Backend Engineer. Node.js · PostgreSQL · Redis · Docker" /></picture></a>
+<a href="https://www.staygent.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/staygent-dark.svg" /><img src="assets/staygent-light.svg" width="400" alt="Staygent: Ethiopian rentals and services marketplace with bookings, KYC and an AI travel agent. Backend and Frontend Engineer. Go · Gin · TypeScript · RabbitMQ" /></picture></a>
+<a href="https://shop-ally-ai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shopally-dark.svg" /><img src="assets/shopally-light.svg" width="400" alt="ShopAlly: AI assistant that helps shoppers find and compare products on web and mobile. Backend Team Lead, A2SV. Go · MongoDB · Redis · Flutter" /></picture></a>
+<a href="https://github.com/segnig/mafia-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mafia-bot-dark.svg" /><img src="assets/mafia-bot-light.svg" width="400" alt="Mafia Bot: Multiplayer Telegram game that recovers running games from snapshots after a crash. Creator, open source. Go · MongoDB · actor model" /></picture></a>
 
-`Node.js` `Express` `PostgreSQL` `Redis` `RabbitMQ` `Docker` `Nginx`
+</div>
 
-### [Staygent](https://www.staygent.tech) · rentals and services marketplace
-**Backend and Frontend Engineer** · Private code
+Nalack and Staygent are private codebases. The rest is open: [ShopAlly](https://github.com/segnig/g6-shopally) · [Mafia Bot](https://github.com/segnig/mafia-bot)
 
-An Ethiopian marketplace with guest, host and admin flows. I worked on the Go API for listings, bookings and KYC, and on the Next.js app, including a streaming chat interface for its AI travel agent.
+## More open source
 
-`Go` `Gin` `PostgreSQL` `RabbitMQ` `Gemini` `Next.js` `TypeScript`
-
-### [ShopAlly](https://shop-ally-ai.vercel.app) · AI shopping assistant
-**Backend Team Lead, A2SV** · [Code](https://github.com/segnig/g6-shopally)
-
-An assistant that helps shoppers find and compare products on web and mobile. I led the Go backend team.
-
-`Go` `MongoDB` `Redis` `LLM` `Next.js` `Flutter`
-
-## Selected open source
-
-| Project | What makes it interesting | Built with |
-|:--|:--|:--|
-| [**mafia-bot**](https://github.com/segnig/mafia-bot) | Multiplayer Telegram game. A pure state-machine engine, one actor per game, and recovery from saved snapshots after a crash | Go, MongoDB |
-| [**telegram-md-bot**](https://github.com/segnig/telegram-md-bot) | Converts GitHub-flavored Markdown to Telegram's format using a real parser, including tables and Mermaid diagrams | Go |
-| [**Telegram data pipeline**](https://github.com/segnig/From-Raw-Telegram-Data-to-an-Analytical-API) | Turns raw posts from medical channels into a dbt warehouse and an analytics API, with image detection | Python, dbt, Dagster, YOLOv8, FastAPI |
-| [**Complaint analysis RAG**](https://github.com/segnig/Intelligent-Complaint-Analysis-for-Financial-Services) | Answers plain-English questions over customer complaints for financial teams | Python, LangChain, ChromaDB |
-| [**Fraud detection**](https://github.com/segnig/ml4fraud-ecommerce-banking) | Compares models on heavily imbalanced transactions and explains predictions with SHAP | Python, LightGBM, CatBoost |
-| [**HealthGuard**](https://github.com/segnig/HealthGuard) | Chrome extension for screen time and hearing health. All data stays on the device | JavaScript, Web Audio API |
+- [**telegram-md-bot**](https://github.com/segnig/telegram-md-bot): converts GitHub-flavored Markdown to Telegram's format using a real parser, including tables and Mermaid diagrams.<br /><sub>Go</sub>
+- [**Telegram data pipeline**](https://github.com/segnig/From-Raw-Telegram-Data-to-an-Analytical-API): turns raw posts from medical channels into a dbt warehouse and an analytics API, with image detection.<br /><sub>Python · dbt · Dagster · YOLOv8 · FastAPI</sub>
+- [**Complaint analysis RAG**](https://github.com/segnig/Intelligent-Complaint-Analysis-for-Financial-Services): answers plain-English questions over customer complaints for financial teams.<br /><sub>Python · LangChain · ChromaDB</sub>
+- [**Fraud detection**](https://github.com/segnig/ml4fraud-ecommerce-banking): compares models on heavily imbalanced transactions and explains predictions with SHAP.<br /><sub>Python · LightGBM · CatBoost</sub>
+- [**HealthGuard**](https://github.com/segnig/HealthGuard): Chrome extension for screen time and hearing health. All data stays on the device.<br /><sub>JavaScript · Web Audio API</sub>
 
 ## Toolkit
 
-| Area | Tools |
-|:--|:--|
-| **Languages** | Go · Python · TypeScript / JavaScript · SQL · C++ |
-| **Backend** | Gin · Node.js / Express · FastAPI · REST · Clean Architecture |
-| **Data and messaging** | PostgreSQL · MongoDB · Redis · RabbitMQ · dbt · Dagster |
-| **ML and AI** | PyTorch · scikit-learn · LightGBM · LangChain · RAG · YOLOv8 |
-| **Delivery** | Docker · GitHub Actions · Nginx · Linux |
-| **Frontend** | Next.js · React · Tailwind CSS |
+**Backend and data**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-backend-dark.svg" /><img src="assets/stack-backend-light.svg" width="400" alt="Go, Node.js, Express, FastAPI, PostgreSQL, MongoDB, Redis, RabbitMQ" /></picture>
+
+**ML, frontend and delivery**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-ml-dark.svg" /><img src="assets/stack-ml-light.svg" width="400" alt="Python, PyTorch, scikit-learn, TypeScript, Next.js, Docker, GitHub Actions, Nginx" /></picture>
+
+Also: Gin, SQL, C++, dbt, Dagster, LangChain, RAG, LightGBM, YOLOv8, React, Tailwind CSS, Linux
 
 ## Recognition
 
