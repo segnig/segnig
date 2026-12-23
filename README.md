@@ -2,10 +2,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" /><img src="assets/hero-light.svg" width="100%" alt="Segni Girma, Backend Engineer. Go, distributed systems and applied ML" /></picture>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=vercel&logoColor=white)](https://segni-girma.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://linkedin.com/in/validresults)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:segnigirma11@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/valid_result)
+<a href="https://segni-girma.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.svg" /><img src="assets/btn-portfolio-light.svg" width="132" alt="Portfolio" /></picture></a>
+<a href="https://linkedin.com/in/validresults"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img src="assets/btn-linkedin-light.svg" width="132" alt="LinkedIn" /></picture></a>
+<a href="mailto:segnigirma11@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" width="132" alt="Email" /></picture></a>
+<a href="https://t.me/valid_result"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-telegram-dark.svg" /><img src="assets/btn-telegram-light.svg" width="132" alt="Telegram" /></picture></a>
 
 [LeetCode](https://leetcode.com/u/valid_result/) · [Codeforces](https://codeforces.com/profile/valid_result) · [Kaggle](https://www.kaggle.com/segnigirma) · [Zindi](https://zindi.africa/users/segnig) · [Medium](https://medium.com/@segnigirma11)
 
@@ -38,11 +38,16 @@ Nalack and Staygent are private codebases. The rest is open: [ShopAlly](https://
 
 ## More open source
 
-- [**telegram-md-bot**](https://github.com/segnig/telegram-md-bot): converts GitHub-flavored Markdown to Telegram's format using a real parser, including tables and Mermaid diagrams.<br /><sub>Go</sub>
-- [**Telegram data pipeline**](https://github.com/segnig/From-Raw-Telegram-Data-to-an-Analytical-API): turns raw posts from medical channels into a dbt warehouse and an analytics API, with image detection.<br /><sub>Python · dbt · Dagster · YOLOv8 · FastAPI</sub>
-- [**Complaint analysis RAG**](https://github.com/segnig/Intelligent-Complaint-Analysis-for-Financial-Services): answers plain-English questions over customer complaints for financial teams.<br /><sub>Python · LangChain · ChromaDB</sub>
-- [**Fraud detection**](https://github.com/segnig/ml4fraud-ecommerce-banking): compares models on heavily imbalanced transactions and explains predictions with SHAP.<br /><sub>Python · LightGBM · CatBoost</sub>
-- [**HealthGuard**](https://github.com/segnig/HealthGuard): Chrome extension for screen time and hearing health. All data stays on the device.<br /><sub>JavaScript · Web Audio API</sub>
+<div align="center">
+
+<a href="https://github.com/segnig/telegram-md-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/telegram-md-bot-dark.svg" /><img src="assets/telegram-md-bot-light.svg" width="400" alt="telegram-md-bot: Converts GitHub Markdown to Telegram format, with tables and Mermaid diagrams. Go · goldmark" /></picture></a>
+<a href="https://github.com/segnig/From-Raw-Telegram-Data-to-an-Analytical-API"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/telegram-pipeline-dark.svg" /><img src="assets/telegram-pipeline-light.svg" width="400" alt="Telegram Data Pipeline: Raw posts from medical channels to a dbt warehouse and analytics API. Python · dbt · Dagster · YOLOv8" /></picture></a>
+<a href="https://github.com/segnig/Intelligent-Complaint-Analysis-for-Financial-Services"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/complaint-rag-dark.svg" /><img src="assets/complaint-rag-light.svg" width="400" alt="Complaint Analysis RAG: Answers plain-English questions over customer complaints for finance teams. Python · LangChain · ChromaDB" /></picture></a>
+<a href="https://github.com/segnig/ml4fraud-ecommerce-banking"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fraud-detection-dark.svg" /><img src="assets/fraud-detection-light.svg" width="400" alt="Fraud Detection: Compares models on imbalanced data and explains each prediction with SHAP. Python · LightGBM · CatBoost" /></picture></a>
+
+</div>
+
+Also: [HealthGuard](https://github.com/segnig/HealthGuard), a Chrome extension for screen time and hearing health that keeps all data on the device.
 
 ## Toolkit
 
@@ -58,11 +63,15 @@ Also: Gin, SQL, C++, dbt, Dagster, LangChain, RAG, LightGBM, YOLOv8, React, Tail
 
 ## Recognition
 
-- **First Best A2SVian of the Year, 2025**, and Most Consistent Problem Solver, A2SV at ASTU
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-a-dark.svg" /><img src="assets/stats-a-light.svg" width="400" alt="#1 A2SVian of the Year ASTU, 2025; 1,000+ Problems solved LeetCode and Codeforces" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-b-dark.svg" /><img src="assets/stats-b-light.svg" width="400" alt="19th of 900 in the Zindi African Credit Scoring Challenge, 2025; 8th ICPC Ethiopia Collegiate contest, 2024" /></picture>
+
+</div>
+
+- **Most Consistent Problem Solver**, A2SV at ASTU, 2025
 - **A2SV Hackathon winner**, 2025
-- **19th of 900** in Zindi's African Credit Scoring Challenge
-- **8th place**, ICPC Ethiopian Collegiate Programming Contest 2024
-- **1,000+ problems solved** on LeetCode and Codeforces
 - **Kifiya AI Mastery Program, with Distinction**, 10 Academy, 2025
 - **WorldQuant University**: [Deep Learning for Computer Vision](https://www.credly.com/badges/56d9f63b-12ab-4f47-a345-4d99cca8b710/public_url) (2025) and [Applied Data Science](https://www.credly.com/badges/f592fd5d-9a21-4bf8-8033-909f82f62850/public_url) (2024)
 
@@ -76,10 +85,7 @@ Also: Gin, SQL, C++, dbt, Dagster, LangChain, RAG, LightGBM, YOLOv8, React, Tail
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=segnig&hide_border=true&theme=github-dark-blue" />
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=segnig&hide_border=true" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=segnig&background=151b23&border=30363d&stroke=30363d&ring=39c5e0&fire=39c5e0&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=39c5e0&sideLabels=f0f6fc&dates=9da7b3&border_radius=12&disable_animations=true" /><img src="https://streak-stats.demolab.com/?user=segnig&background=f6f8fa&border=d1d9e0&stroke=d1d9e0&ring=087990&fire=087990&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=087990&sideLabels=1f2328&dates=59636e&border_radius=12&disable_animations=true" width="600" alt="GitHub contribution streak" /></picture>
 
 </div>
 
